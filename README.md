@@ -2,8 +2,8 @@
 
 ## Features
 
-- 🌸 **Beautiful GUI:** Pastel-themed, user-friendly interface for an enjoyable experience.
-- 🔐 **Password Strength Analysis:** Rates passwords from "Very Weak" to "Very Strong" based on 6 criteria.
-- 💡 **Actionable Suggestions:** Provides real-time, easy-to-understand feedback on how to improve your password.
-- 👁️ **Show/Hide Password:** Toggle visibility for easy entry.
-- 📊 **Visual Progress Bar:** See your password strength at a glance.
+-  **Beautiful GUI:** Pastel-themed, user-friendly interface for an enjoyable experience.
+-  **Password Strength Analysis:** Rates passwords from "Very Weak" to "Very Strong" based on 6 criteria.
+-  **Actionable Suggestions:** Provides real-time, easy-to-understand feedback on how to improve your password.
+- 👁️**Show/Hide Password:** Toggle visibility for easy entry.
+- **Visual Progress Bar:** See your password strength at a glance.
